@@ -1,0 +1,51 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# PyTorch model files
+*.pth
+*.pt
+*.ckpt
+
+# Dataset files (large binary/image data)
+dataset/
+dataset_v2/
+src/dataset/
+src/inference_results/
+
+# TensorBoard logs
+src/runs/
+runs/
+
+# Training checkpoints
+src/checkpoints_final/
+checkpoints/
+
+# Result images
+src/result_*.jpg
+models/result_*.jpg
+models/confusion_matrix.png
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
